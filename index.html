@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Car Shop Management</h1>
+        
+        <div class="form-section">
+            <h2>Add New Car</h2>
+            <form id="car-form">
+                <div class="form-group">
+                    <input type="text" id="brand" placeholder="Brand" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="model" placeholder="Model" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="color" placeholder="Color" required>
+                </div>
+                <div class="form-group">
+                    <select id="fuel" required>
+                        <option value="">Fuel Type</option>
+                        <option value="Petrol">Petrol</option>
+                        <option value="Diesel">Diesel</option>
+                        <option value="Electric">Electric</option>
+                        <option value="Hybrid">Hybrid</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="modelYear" placeholder="Year" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="price" placeholder="Price (€)" required>
+                </div>
+                <button type="submit">Add Car</button>
+            </form>
+        </div>
+        
+        <div id="cars-list"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
